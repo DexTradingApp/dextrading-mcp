@@ -1,0 +1,20 @@
+{
+  "name": "dextrading-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.dextrading/dextrading",
+  "description": "DexTrading's free, read-only MCP server: on-chain traders worth copying, wallet report cards, copy groups, smart-money buys and meme coin narratives for AI assistants. No API key.",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "copy-trading", "solana", "smart-money", "memecoins", "on-chain", "crypto", "ai-agents"],
+  "homepage": "https://dextrading.com/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/DexTradingApp/dextrading-mcp.git" },
+  "bugs": { "url": "https://github.com/DexTradingApp/dextrading-mcp/issues" },
+  "license": "MIT",
+  "author": "DexTrading (https://dextrading.com)",
+  "type": "module",
+  "bin": { "dextrading-mcp": "bin/dextrading-mcp.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20.3" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:live": "node test/live.js"
+  }
+}
