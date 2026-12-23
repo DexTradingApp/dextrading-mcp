@@ -15,22 +15,23 @@ made. If your assistant can connect to a web address, you don't need it: add `ht
 
 ## Setup
 
-You need [Node.js](https://nodejs.org) 20.3 or newer. Test the connection first:
+You need [Node.js](https://nodejs.org) 20.3 or newer and [Git](https://git-scm.com). The package installs from this
+repository and isn't on npm. Test the connection first:
 
 ```bash
-npx -y dextrading-mcp --check
+npx -y github:DexTradingApp/dextrading-mcp --check
 ```
 
 **Claude Code**
 
 ```bash
-claude mcp add dextrading -- npx -y dextrading-mcp
+claude mcp add dextrading -- npx -y github:DexTradingApp/dextrading-mcp
 ```
 
 **Codex**
 
 ```bash
-codex mcp add dextrading -- npx -y dextrading-mcp
+codex mcp add dextrading -- npx -y github:DexTradingApp/dextrading-mcp
 ```
 
 **Claude Desktop, Cursor, Gemini CLI and most other apps** (in the app's MCP settings file):
@@ -40,7 +41,7 @@ codex mcp add dextrading -- npx -y dextrading-mcp
   "mcpServers": {
     "dextrading": {
       "command": "npx",
-      "args": ["-y", "dextrading-mcp"]
+      "args": ["-y", "github:DexTradingApp/dextrading-mcp"]
     }
   }
 }
@@ -54,13 +55,13 @@ codex mcp add dextrading -- npx -y dextrading-mcp
     "dextrading": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "dextrading-mcp"]
+      "args": ["-y", "github:DexTradingApp/dextrading-mcp"]
     }
   }
 }
 ```
 
-On Windows, if `npx` isn't found, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "dextrading-mcp"]`.
+On Windows, if `npx` isn't found, use `"command": "cmd"` with `"args": ["/c", "npx", "-y", "github:DexTradingApp/dextrading-mcp"]`.
 
 **Docker**
 
