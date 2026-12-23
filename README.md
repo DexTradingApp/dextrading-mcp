@@ -13,6 +13,13 @@ This package runs on your computer and passes your assistant's requests to DexTr
 made. If your assistant can connect to a web address, you don't need it: add `https://dextrading.com/api/mcp` instead
 ([how, for each assistant](https://dextrading.com/mcp)).
 
+## Try it on Glama
+
+[![DexTrading MCP server on Glama](https://glama.ai/mcp/servers/DexTradingApp/dextrading-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DexTradingApp/dextrading-mcp)
+
+On [Glama](https://glama.ai/mcp/servers/DexTradingApp/dextrading-mcp) you can browse the tools, see the server's quality score, and test it online with
+[MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Setup
 
 You need [Node.js](https://nodejs.org) 20.3 or newer and [Git](https://git-scm.com). The package installs from this
